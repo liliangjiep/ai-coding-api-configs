@@ -1,8 +1,8 @@
-# AI Coding Tools One-Click Configurator (Claude Code / Codex CLI / WorkBuddy / Cursor / Trae)
+# AI 一键接入中转站工具（Claude Code / Codex CLI / WorkBuddy / Cursor / Trae）
 
 [English](#english) | [中文一键配置教程](#中文一键配置教程)
 
-Universal open-source configuration starter & latency checker for **Claude Code CLI, OpenAI Codex CLI, WorkBuddy, Cursor, Trae, Cline, and Cherry Studio** on **Windows and macOS/Linux**. Works with any OpenAI/Anthropic-compatible API gateway (demonstrated with [Wanmo (`wanmoapi.top`)](https://wanmoapi.top/)).
+Universal one-click AI API proxy & gateway setup tool for **Claude Code CLI, OpenAI Codex CLI, WorkBuddy, Cursor, Trae, Cline, and Cherry Studio** on **Windows and macOS/Linux**. Works with any OpenAI/Anthropic-compatible API relay (demo: [Wanmo (`wanmoapi.top`)](https://wanmoapi.top/)).
 
 ---
 
@@ -43,7 +43,7 @@ python3 check_models.py --protocol anthropic --model claude-sonnet-4-5 --api-key
 
 ## 中文一键配置教程
 
-本工具完全开源免费、零第三方依赖，支持**任意兼容 OpenAI / Anthropic 协议的中转站**（脚本内默认以支持公开检测与实时计价的 [万模 Wanmo (`wanmoapi.top`)](https://wanmoapi.top/) 作为演示地址，可自行替换）。
+这是一个专为小白和开发者打造的 **AI 一键接入中转站工具**（完全开源免费、零依赖），支持**任意兼容 OpenAI / Anthropic 协议的中转站**（脚本内默认以支持公开检测与实时计价的 [万模 Wanmo (`wanmoapi.top`)](https://wanmoapi.top/) 作为演示地址，可自行替换）。
 
 ### 一、小白一键启动脚本（Windows & Mac 通用）
 
